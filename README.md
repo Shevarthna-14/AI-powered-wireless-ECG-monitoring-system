@@ -19,6 +19,11 @@ The system integrates **AI-based analytics** to assist in detecting potential he
 - **Hardware:** AD8232ACPZ-R7, HC-05 Bluetooth module, Arduino Uno
 - **AI Integration:** Google’s Gemma (RAG chatbot)
 
+## Team Members
+- Harish P
+- Varsha K
+- Shevarthna M
+
 ## Installation & Setup
 ### 1. Clone the Repository
 ```sh
